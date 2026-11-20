@@ -1,0 +1,127 @@
+{
+  "visit": {
+    "title": "南京博物院参观与预约",
+    "url": "https://www.njmuseum.org.cn/zh/visitIndex",
+    "checkedAt": "2026-11-20"
+  },
+  "museum": {
+    "title": "南京博物院展览列表",
+    "url": "https://www.njmuseum.org.cn/zh/exhibitionList?id=3&pid=1",
+    "checkedAt": "2026-11-20"
+  },
+  "gold": {
+    "title": "南京博物院：金兽",
+    "url": "https://www.njmuseum.org.cn/zh/collectionDetails?id=171",
+    "checkedAt": "2026-11-20"
+  },
+  "sages": {
+    "title": "南京博物院：竹林七贤与荣启期砖画",
+    "url": "https://www.njmuseum.org.cn/zh/collectionDetails?id=465",
+    "checkedAt": "2026-11-20"
+  },
+  "tower": {
+    "title": "故宫博物院：报恩寺塔",
+    "url": "https://www.dpm.org.cn/lemmas/244848.html",
+    "checkedAt": "2026-11-20"
+  },
+  "six": {
+    "title": "南京博物院：历史馆",
+    "url": "https://www.njmuseum.com/en/historyIndex",
+    "checkedAt": "2026-11-20"
+  },
+  "modern": {
+    "title": "南京博物院：南京城市印象",
+    "url": "https://www.njmuseum.org.cn/en/generalDetails?id=555",
+    "checkedAt": "2026-11-20"
+  },
+  "ming": {
+    "title": "中山陵园：明孝陵简介",
+    "url": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/",
+    "checkedAt": "2026-11-20"
+  },
+  "ticket": {
+    "title": "钟山风景名胜区旅游指南",
+    "url": "https://zschina.nanjing.gov.cn/zszx/dtxx/202506/t20250626_5593899.html",
+    "checkedAt": "2026-11-20"
+  },
+  "sifang": {
+    "title": "中山陵园：四方城",
+    "url": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/zyjd_73297/201808/t20180825_3860157.html",
+    "checkedAt": "2026-11-20"
+  },
+  "stone": {
+    "title": "中山陵园：石象路",
+    "url": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/zyjd_73297/201810/t20181015_3860149.html",
+    "checkedAt": "2026-11-20"
+  },
+  "wenwu": {
+    "title": "中山陵园：文武方门",
+    "url": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/zyjd_73297/201808/t20180825_3860154.html",
+    "checkedAt": "2026-11-20"
+  },
+  "minglou": {
+    "title": "中山陵园：方城明楼",
+    "url": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/zyjd_73297/201808/t20180825_3860153.html",
+    "checkedAt": "2026-11-20"
+  },
+  "stele": {
+    "title": "中山陵园：百年告示碑与治隆唐宋碑",
+    "url": "https://zschina.nanjing.gov.cn/lyzx/202511/t20251103_5681473.html",
+    "checkedAt": "2026-11-20"
+  },
+  "mendong": {
+    "title": "南京地方志：老门东人文轶事",
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202412/t20241220_5037424.html",
+    "checkedAt": "2026-11-20"
+  },
+  "alley": {
+    "title": "南京地方志：南京老街巷",
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202406/t20240611_4687513.html",
+    "checkedAt": "2026-11-20"
+  },
+  "bridge": {
+    "title": "南京地方志：寻访朱偰笔下的秦淮",
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202604/t20260416_5824879.html",
+    "checkedAt": "2026-11-20"
+  },
+  "street": {
+    "title": "南京地方志：古风新韵门东行",
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202411/t20241101_4998828.html",
+    "checkedAt": "2026-11-20"
+  },
+  "food": {
+    "title": "南京市政府：科巷新市集",
+    "url": "https://www.nanjing.gov.cn/zzb/ywdt/msxx/202512/t20251230_5753351.html",
+    "checkedAt": "2026-11-20"
+  },
+  "food2": {
+    "title": "南京市政府：菜场小巷美食",
+    "url": "https://www.nanjing.gov.cn/zgnjsjb/jrtt/202308/t20230815_3986655.html",
+    "checkedAt": "2026-11-20"
+  },
+  "duck": {
+    "title": "南京地方志：鸭血汤",
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202409/t20240927_4774918.html",
+    "checkedAt": "2026-11-20"
+  },
+  "lake": {
+    "title": "玄武湖景区官网",
+    "url": "https://xuanwuhu.net/index.aspx",
+    "checkedAt": "2026-11-20"
+  },
+  "lakestory": {
+    "title": "玄武湖景区特色",
+    "url": "https://www.xuanwuhu.net/jqts/jqts.aspx",
+    "checkedAt": "2026-11-20"
+  },
+  "lakeguide": {
+    "title": "玄武湖2026官方导览图",
+    "url": "https://www.xuanwuhu.net/UploadFile/20260921023237.pdf",
+    "checkedAt": "2026-11-20"
+  },
+  "wall": {
+    "title": "南京市政府：解放门至玄武门城墙",
+    "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202508/t20250826_5635731.html",
+    "checkedAt": "2026-11-20"
+  }
+}

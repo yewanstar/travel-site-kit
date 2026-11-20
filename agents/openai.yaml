@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行网站生成器"
+  short_description: "把旅行计划变成带地图导航、天气背景及共享清单的可分享网站"
+  default_prompt: "使用 $travel-site-kit 根据目的地、日期和预约安排生成旅行网站，并检查依赖与分享方式。"

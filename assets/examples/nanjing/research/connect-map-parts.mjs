@@ -1,0 +1,5 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const trip=JSON.parse(await readFile('trip.json','utf8'));
+const distance=(a,b)=>Math.hypot((a[0]-b[0])*Math.cos(a[1]*Math.PI/180),a[1]-b[1])*111195;
+for(const day of trip.days)for(let i=0;i<day.legs.length;i++){const leg=day.legs[i],from=(day.stops[i].exit||day.stops[i]).wgs84,to=day.stops[i+1].wgs84;leg.mapParts||={};for(const mode of leg.mode==='walk'?['walk']:['transit','taxi']){const original=leg.mapParts[mode]||(leg.geometry?.[mode]?[{kind:mode,coordinates:leg.geometry[mode],source:leg.evidence?.find(x=>x.title?.includes('轨迹'))?.url}]:[]);if(!original.length)continue;const parts=[];let previous=from;const connect=next=>{if(distance(previous,next)>.05)parts.push({kind:'access',schematic:true,label:'定位点与路网接入',coordinates:[previous,next],source:'POI endpoint / service network attachment'});previous=next};for(const part of original){if(!part.coordinates?.length)continue;connect(part.coordinates[0]);parts.push(part);previous=part.coordinates.at(-1)}connect(to);leg.mapParts[mode]=parts;}}
+await writeFile('trip.json',JSON.stringify(trip,null,2)+'\n');console.log('全部交通方式已明确路网接入段，保留原服务几何。');

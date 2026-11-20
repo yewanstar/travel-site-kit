@@ -1,0 +1,109 @@
+{
+  "id": "xian-example",
+  "title": "西安两日",
+  "city": "西安",
+  "timezone": "Asia/Shanghai",
+  "demo": true,
+  "center": {
+    "lat": 34.26,
+    "lon": 108.95
+  },
+  "packingMode": "shared",
+  "defaultTransport": "taxi",
+  "map": {
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "packing": [
+    "身份证",
+    "充电宝",
+    "充电线",
+    "耳机",
+    "换洗衣物",
+    "纸巾"
+  ],
+  "days": [
+    {
+      "date": "2030-05-01",
+      "stops": [
+        {
+          "id": "bell",
+          "name": "西安钟楼",
+          "wgs84": [
+            108.9398,
+            34.2591
+          ],
+          "locationSource": "示例坐标，需核验",
+          "background": {
+            "text": "请由AI根据可靠来源补充建造年代、用途变化以及现场值得看的细节。",
+            "sources": []
+          }
+        },
+        {
+          "id": "wall",
+          "name": "西安城墙南门",
+          "wgs84": [
+            108.9411,
+            34.2503
+          ],
+          "locationSource": "示例坐标，需核验",
+          "reservation": "示例：按预约时间入园"
+        }
+      ],
+      "legs": [
+        {
+          "from": "bell",
+          "to": "wall",
+          "mode": "walk",
+          "deadline": "示例：16:00前出发",
+          "planningMinutes": 25,
+          "bufferMinutes": 10,
+          "steps": [
+            "示例路线，发布前核验入口及步行路线。"
+          ],
+          "metro": []
+        }
+      ]
+    },
+    {
+      "date": "2030-05-02",
+      "stops": [
+        {
+          "id": "museum",
+          "name": "陕西历史博物馆",
+          "wgs84": [
+            108.9542,
+            34.2234
+          ],
+          "locationSource": "示例坐标，需核验"
+        },
+        {
+          "id": "pagoda",
+          "name": "大雁塔",
+          "wgs84": [
+            108.9583,
+            34.2195
+          ],
+          "locationSource": "示例坐标，需核验"
+        }
+      ],
+      "legs": [
+        {
+          "from": "museum",
+          "to": "pagoda",
+          "mode": "taxi",
+          "deadline": "示例：15:00前出发",
+          "planningMinutes": 25,
+          "bufferMinutes": 15,
+          "steps": [],
+          "metro": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "示例只用于验证模板，不是已核验的西安攻略。",
+    "地图没有真实道路几何时只标地点，不把直线当作可走路线。"
+  ],
+  "hotels": []
+}

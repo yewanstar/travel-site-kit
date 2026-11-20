@@ -1,0 +1,789 @@
+[
+  {
+    "date": "2026-11-21",
+    "from": "新街口站20口 · 集合",
+    "to": "南京博物院 · 南门",
+    "planningMinutes": 50,
+    "departBy": "08:10",
+    "arriveBy": "09:00",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 22,
+        "meters": 4302,
+        "walkingMeters": 966,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      },
+      "taxi": {
+        "minutes": 24,
+        "meters": 6251,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "steps": [
+          {
+            "text": "从新街口站20口进入地铁，按站内标识乘车；本段服务总步行966米（含进出站）。"
+          },
+          {
+            "text": "2号线 · 经天路方向，乘3站，从新街口到明故宫。"
+          },
+          {
+            "text": "从明故宫地铁站-1口出站，步行到南京博物院 · 南门。",
+            "walkFrom": {
+              "name": "明故宫地铁站-1口",
+              "wgs84": [
+                118.81528687235348,
+                32.04149210354342
+              ],
+              "locationSource": "https://map.baidu.com/poi/6cbb09a341014d86b04c49a1"
+            },
+            "walkTo": {
+              "name": "南京博物院 · 南门",
+              "wgs84": [
+                118.820289,
+                32.04121
+              ],
+              "gcj02": [
+                118.825426,
+                32.039099
+              ],
+              "locationSource": "https://map.baidu.com/poi/52c60ced7840eedc441a323d"
+            }
+          }
+        ],
+        "metro": [
+          {
+            "number": "2",
+            "color": "#C5003E"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "从本段起点的地面可停车位置联系司机，终点选择南京博物院 · 南门；实际接驾点在App内确认。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E9%9B%86%E5%90%88%24%24%24%24%24%24&en=1%24%2452c60ced7840eedc441a323d%24%2413228450.74%2C3746363.09%24%24%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2+%C2%B7+%E5%8D%97%E9%97%A8%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E9%9B%86%E5%90%88%24%24%24%24%24%24&en=1%24%2452c60ced7840eedc441a323d%24%2413228450.74%2C3746363.09%24%24%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2+%C2%B7+%E5%8D%97%E9%97%A8%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.7762%2C%22lat%22%3A32.044045%7D%2C%7B%22lon%22%3A118.820289%2C%22lat%22%3A32.04121%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对出站口：明故宫地铁站-1口",
+        "url": "https://map.baidu.com/poi/6cbb09a341014d86b04c49a1"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "from": "南京博物院 · 南门",
+    "to": "科巷 · 午餐",
+    "planningMinutes": 50,
+    "departBy": "12:15",
+    "arriveBy": "13:05",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 24,
+        "meters": 3573,
+        "walkingMeters": 1232,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      },
+      "taxi": {
+        "minutes": 12,
+        "meters": 3074,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "steps": [
+          {
+            "text": "先从南京博物院 · 南门步行到明故宫地铁站-1口，再按站内线路指引乘车。服务计距含进出站，本段总步行1232米。",
+            "walkFrom": {
+              "name": "南京博物院 · 南门",
+              "wgs84": [
+                118.820289,
+                32.04121
+              ],
+              "gcj02": [
+                118.825426,
+                32.039099
+              ],
+              "locationSource": "https://map.baidu.com/poi/52c60ced7840eedc441a323d"
+            },
+            "walkTo": {
+              "name": "明故宫地铁站-1口",
+              "wgs84": [
+                118.81528687235348,
+                32.04149210354342
+              ],
+              "locationSource": "https://map.baidu.com/poi/6cbb09a341014d86b04c49a1"
+            }
+          },
+          {
+            "text": "2号线 · 鱼嘴方向，乘2站，从明故宫到大行宫。"
+          },
+          {
+            "text": "从大行宫地铁站-3口出站，步行到科巷 · 午餐。",
+            "walkFrom": {
+              "name": "大行宫地铁站-3口",
+              "wgs84": [
+                118.78984407218326,
+                32.04284810713457
+              ],
+              "locationSource": "https://map.baidu.com/poi/1ac87318ab451cfe4d554724"
+            },
+            "walkTo": {
+              "name": "科巷 · 午餐",
+              "wgs84": [
+                118.793141,
+                32.04055
+              ],
+              "gcj02": [
+                118.798329,
+                32.038485
+              ],
+              "locationSource": "https://map.baidu.com/poi/3eb217db8bb717f04c776e2e"
+            }
+          }
+        ],
+        "metro": [
+          {
+            "number": "2",
+            "color": "#C5003E"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "从本段起点的地面可停车位置联系司机，终点选择科巷 · 午餐；实际接驾点在App内确认。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%2452c60ced7840eedc441a323d%24%2413228450.74%2C3746363.09%24%24%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2+%C2%B7+%E5%8D%97%E9%97%A8%24%24%24%24%24%24&en=1%24%243eb217db8bb717f04c776e2e%24%2413225426.16%2C3746318.09%24%24%E7%A7%91%E5%B7%B7+%C2%B7+%E5%8D%88%E9%A4%90%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%2452c60ced7840eedc441a323d%24%2413228450.74%2C3746363.09%24%24%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2+%C2%B7+%E5%8D%97%E9%97%A8%24%24%24%24%24%24&en=1%24%243eb217db8bb717f04c776e2e%24%2413225426.16%2C3746318.09%24%24%E7%A7%91%E5%B7%B7+%C2%B7+%E5%8D%88%E9%A4%90%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.820289%2C%22lat%22%3A32.04121%7D%2C%7B%22lon%22%3A118.793141%2C%22lat%22%3A32.04055%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对进站口：明故宫地铁站-1口",
+        "url": "https://map.baidu.com/poi/6cbb09a341014d86b04c49a1"
+      },
+      {
+        "title": "核对出站口：大行宫地铁站-3口",
+        "url": "https://map.baidu.com/poi/1ac87318ab451cfe4d554724"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "from": "科巷 · 午餐",
+    "to": "老门东 · 牌坊",
+    "planningMinutes": 60,
+    "departBy": "14:00",
+    "arriveBy": "15:00",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 32,
+        "meters": 4899,
+        "walkingMeters": 1568,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      },
+      "taxi": {
+        "minutes": 19,
+        "meters": 5224,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "steps": [
+          {
+            "text": "先从科巷 · 午餐步行到大行宫地铁站-3口，再按站内线路指引乘车。服务计距含进出站，本段总步行1568米。",
+            "walkFrom": {
+              "name": "科巷 · 午餐",
+              "wgs84": [
+                118.793141,
+                32.04055
+              ],
+              "gcj02": [
+                118.798329,
+                32.038485
+              ],
+              "locationSource": "https://map.baidu.com/poi/3eb217db8bb717f04c776e2e"
+            },
+            "walkTo": {
+              "name": "大行宫地铁站-3口",
+              "wgs84": [
+                118.78984407218326,
+                32.04284810713457
+              ],
+              "locationSource": "https://map.baidu.com/poi/1ac87318ab451cfe4d554724"
+            }
+          },
+          {
+            "text": "3号线 · 秣陵方向，乘3站，从大行宫到武定门。"
+          },
+          {
+            "text": "从武定门地铁站-2口出站，步行到老门东 · 牌坊。",
+            "walkFrom": {
+              "name": "武定门地铁站-2口",
+              "wgs84": [
+                118.7890078339819,
+                32.01489587021478
+              ],
+              "locationSource": "https://map.baidu.com/poi/3dd3d14d18d53733f33cbafa"
+            },
+            "walkTo": {
+              "name": "老门东 · 牌坊",
+              "wgs84": [
+                118.782744,
+                32.014815
+              ],
+              "gcj02": [
+                118.787945,
+                32.012768
+              ],
+              "locationSource": "https://map.baidu.com/poi/b4111a4582c647cbebe582ed"
+            }
+          }
+        ],
+        "metro": [
+          {
+            "number": "3",
+            "color": "#018237"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "车辆到老门东周边允许下车的道路，再步行到牌坊；不把牌坊内步行街当作车道。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%243eb217db8bb717f04c776e2e%24%2413225426.16%2C3746318.09%24%24%E7%A7%91%E5%B7%B7+%C2%B7+%E5%8D%88%E9%A4%90%24%24%24%24%24%24&en=1%24%24b4111a4582c647cbebe582ed%24%2413224270.26%2C3742948.09%24%24%E8%80%81%E9%97%A8%E4%B8%9C+%C2%B7+%E7%89%8C%E5%9D%8A%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%243eb217db8bb717f04c776e2e%24%2413225426.16%2C3746318.09%24%24%E7%A7%91%E5%B7%B7+%C2%B7+%E5%8D%88%E9%A4%90%24%24%24%24%24%24&en=1%24%24b4111a4582c647cbebe582ed%24%2413224270.26%2C3742948.09%24%24%E8%80%81%E9%97%A8%E4%B8%9C+%C2%B7+%E7%89%8C%E5%9D%8A%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.793141%2C%22lat%22%3A32.04055%7D%2C%7B%22lon%22%3A118.782744%2C%22lat%22%3A32.014815%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对进站口：大行宫地铁站-3口",
+        "url": "https://map.baidu.com/poi/1ac87318ab451cfe4d554724"
+      },
+      {
+        "title": "核对出站口：武定门地铁站-2口",
+        "url": "https://map.baidu.com/poi/3dd3d14d18d53733f33cbafa"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "from": "老门东 · 牌坊",
+    "to": "夫子庙 · 文德桥",
+    "planningMinutes": 35,
+    "departBy": "15:45",
+    "arriveBy": "16:20",
+    "bufferMinutes": 10,
+    "estimates": {
+      "walk": {
+        "minutes": 18,
+        "meters": 1490,
+        "checkedAt": "2026-11-20T12:32:18.485Z"
+      }
+    },
+    "options": {
+      "walk": {
+        "steps": [
+          {
+            "text": "从老门东牌坊一带，经来燕路、大石坝街到乌衣巷，再到文德桥；服务路径约1.5公里。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "核对带途经点的步行路线",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.782744%2C%22lat%22%3A32.014815%7D%2C%7B%22lon%22%3A118.78441%2C%22lat%22%3A32.020664%7D%2C%7B%22lon%22%3A118.784049%2C%22lat%22%3A32.021462%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "from": "夫子庙 · 文德桥",
+    "to": "新街口站20口 · 返回",
+    "planningMinutes": 45,
+    "departBy": "18:30",
+    "arriveBy": "19:15",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 30,
+        "meters": 3559,
+        "walkingMeters": 1578,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      },
+      "taxi": {
+        "minutes": 17,
+        "meters": 3185,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "metro": [
+          {
+            "number": "1",
+            "color": "#01A2E2"
+          }
+        ],
+        "steps": [
+          {
+            "text": "先从夫子庙 · 文德桥步行到三山街·工商银行地铁站-4口，再按站内线路指引乘车。服务计距含进出站，本段总步行1578米。",
+            "walkFrom": {
+              "name": "夫子庙 · 文德桥",
+              "wgs84": [
+                118.784049,
+                32.021462
+              ],
+              "gcj02": [
+                118.789249,
+                32.019412
+              ],
+              "locationSource": "https://map.baidu.com/poi/695560d8fee6635996f08ce4"
+            },
+            "walkTo": {
+              "name": "三山街·工商银行地铁站-4口",
+              "wgs84": [
+                118.77628910251455,
+                32.02382551813225
+              ],
+              "locationSource": "https://map.baidu.com/poi/162c530b3689579522f017e5"
+            }
+          },
+          {
+            "text": "1号线 · 八卦洲大桥南方向，乘2站到新街口。"
+          },
+          {
+            "text": "在新街口站按20口出站，回到集合点。"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "先从文德桥走出步行区，到临近可停车道路按订单会合，再前往新街口。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%24695560d8fee6635996f08ce4%24%2413224415.27%2C3743818.07%24%24%E5%A4%AB%E5%AD%90%E5%BA%99+%C2%B7+%E6%96%87%E5%BE%B7%E6%A1%A5%24%24%24%24%24%24&en=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E8%BF%94%E5%9B%9E%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%24695560d8fee6635996f08ce4%24%2413224415.27%2C3743818.07%24%24%E5%A4%AB%E5%AD%90%E5%BA%99+%C2%B7+%E6%96%87%E5%BE%B7%E6%A1%A5%24%24%24%24%24%24&en=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E8%BF%94%E5%9B%9E%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.784049%2C%22lat%22%3A32.021462%7D%2C%7B%22lon%22%3A118.7762%2C%22lat%22%3A32.044045%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对进站口：三山街·工商银行地铁站-4口",
+        "url": "https://map.baidu.com/poi/162c530b3689579522f017e5"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "from": "新街口站20口 · 集合",
+    "to": "明孝陵 · 3号门",
+    "planningMinutes": 60,
+    "departBy": "08:00",
+    "arriveBy": "09:00",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 24,
+        "meters": 5793,
+        "walkingMeters": 960,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      },
+      "taxi": {
+        "minutes": 27,
+        "meters": 7199,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "steps": [
+          {
+            "text": "从新街口站20口进入地铁，按站内标识乘车；本段服务总步行960米（含进出站）。"
+          },
+          {
+            "text": "2号线 · 经天路方向，乘4站，从新街口到苜蓿园。"
+          },
+          {
+            "text": "从苜蓿园地铁站-1口出站，步行到明孝陵 · 3号门。",
+            "walkFrom": {
+              "name": "苜蓿园地铁站-1口",
+              "wgs84": [
+                118.83043903768665,
+                32.04257490602443
+              ],
+              "locationSource": "https://map.baidu.com/poi/9d3089a7f447d3d5eb1e97e7"
+            },
+            "walkTo": {
+              "name": "明孝陵 · 3号门",
+              "wgs84": [
+                118.830977,
+                32.044768
+              ],
+              "gcj02": [
+                118.836091,
+                32.042636
+              ],
+              "locationSource": "https://map.baidu.com/poi/9d60973e1e9b828f03ff2d71"
+            }
+          }
+        ],
+        "metro": [
+          {
+            "number": "2",
+            "color": "#C5003E"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "从本段起点的地面可停车位置联系司机，终点选择明孝陵 · 3号门；实际接驾点在App内确认。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E9%9B%86%E5%90%88%24%24%24%24%24%24&en=1%24%249d60973e1e9b828f03ff2d71%24%2413229644.31%2C3746799.67%24%24%E6%98%8E%E5%AD%9D%E9%99%B5+%C2%B7+3%E5%8F%B7%E9%97%A8%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E9%9B%86%E5%90%88%24%24%24%24%24%24&en=1%24%249d60973e1e9b828f03ff2d71%24%2413229644.31%2C3746799.67%24%24%E6%98%8E%E5%AD%9D%E9%99%B5+%C2%B7+3%E5%8F%B7%E9%97%A8%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.7762%2C%22lat%22%3A32.044045%7D%2C%7B%22lon%22%3A118.830977%2C%22lat%22%3A32.044768%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对出站口：苜蓿园地铁站-1口",
+        "url": "https://map.baidu.com/poi/9d3089a7f447d3d5eb1e97e7"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "from": "明孝陵 · 7号门",
+    "to": "苜蓿园站1口 · 午餐集合",
+    "planningMinutes": 45,
+    "departBy": "12:15",
+    "arriveBy": "13:00",
+    "bufferMinutes": 10,
+    "estimates": {
+      "walk": {
+        "minutes": 25,
+        "meters": 2074,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "walk": {
+        "steps": [
+          {
+            "text": "从明孝陵7号门出，步行回苜蓿园站1口；服务路径约2.1公里，沿景区外道路慢走。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "OSM步行路由原始查询",
+        "url": "https://valhalla1.openstreetmap.de/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "from": "苜蓿园站1口 · 午餐集合",
+    "to": "玄武湖 · 解放门入园",
+    "planningMinutes": 65,
+    "departBy": "14:00",
+    "arriveBy": "15:05",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 35,
+        "meters": 6836,
+        "walkingMeters": 1344,
+        "checkedAt": "2026-11-20T12:33:25.063Z"
+      },
+      "taxi": {
+        "minutes": 21,
+        "meters": 6634,
+        "checkedAt": "2026-11-20T12:33:25.204Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "steps": [
+          {
+            "text": "从苜蓿园站1口进入地铁，按站内标识乘车；本段服务总步行1344米（含进出站）。"
+          },
+          {
+            "text": "2号线 · 鱼嘴方向，乘3站，从苜蓿园到大行宫。"
+          },
+          {
+            "text": "在大行宫站内步行309米换乘。"
+          },
+          {
+            "text": "3号线 · 林场方向，乘2站，从大行宫到鸡鸣寺。"
+          },
+          {
+            "text": "从鸡鸣寺地铁站-5口出站，步行到玄武湖 · 解放门入园。",
+            "walkFrom": {
+              "name": "鸡鸣寺地铁站-5口",
+              "wgs84": [
+                118.79148080854905,
+                32.0597349016952
+              ],
+              "locationSource": "https://map.baidu.com/poi/9cc442aa3cd9f11dcafa5fea"
+            },
+            "walkTo": {
+              "name": "玄武湖 · 解放门入园",
+              "wgs84": [
+                118.7915,
+                32.064285
+              ],
+              "gcj02": [
+                118.796693,
+                32.062217
+              ],
+              "locationSource": "https://map.baidu.com/poi/d3ef51ec0b9f884cc8213d2c"
+            }
+          }
+        ],
+        "metro": [
+          {
+            "number": "2",
+            "color": "#C5003E"
+          },
+          {
+            "number": "3",
+            "color": "#018237"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "从本段起点的地面可停车位置联系司机，终点选择玄武湖 · 解放门入园；实际接驾点在App内确认。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%249d3089a7f447d3d5eb1e97e7%24%2413229583.98%2C3746514.39%24%24%E8%8B%9C%E8%93%BF%E5%9B%AD%E7%AB%991%E5%8F%A3+%C2%B7+%E5%8D%88%E9%A4%90%E9%9B%86%E5%90%88%24%24%24%24%24%24&en=1%24%24d3ef51ec0b9f884cc8213d2c%24%2413225246.31%2C3749420.19%24%24%E7%8E%84%E6%AD%A6%E6%B9%96+%C2%B7+%E8%A7%A3%E6%94%BE%E9%97%A8%E5%85%A5%E5%9B%AD%24%24%24%24%24%24&sy=0&bttp=0"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%249d3089a7f447d3d5eb1e97e7%24%2413229583.98%2C3746514.39%24%24%E8%8B%9C%E8%93%BF%E5%9B%AD%E7%AB%991%E5%8F%A3+%C2%B7+%E5%8D%88%E9%A4%90%E9%9B%86%E5%90%88%24%24%24%24%24%24&en=1%24%24d3ef51ec0b9f884cc8213d2c%24%2413225246.31%2C3749420.19%24%24%E7%8E%84%E6%AD%A6%E6%B9%96+%C2%B7+%E8%A7%A3%E6%94%BE%E9%97%A8%E5%85%A5%E5%9B%AD%24%24%24%24%24%24&sy=0&bttp=0"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.830439%2C%22lat%22%3A32.042575%7D%2C%7B%22lon%22%3A118.7915%2C%22lat%22%3A32.064285%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对出站口：鸡鸣寺地铁站-5口",
+        "url": "https://map.baidu.com/poi/9cc442aa3cd9f11dcafa5fea"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "from": "玄武湖 · 解放门入园",
+    "to": "解放门 · 湖岸环线终点",
+    "planningMinutes": 75,
+    "departBy": "15:35",
+    "arriveBy": "16:50",
+    "bufferMinutes": 15,
+    "estimates": {
+      "walk": {
+        "minutes": 16,
+        "meters": 1301,
+        "checkedAt": "2026-11-20T12:33:26.530Z"
+      }
+    },
+    "options": {
+      "walk": {
+        "steps": [
+          {
+            "text": "解放门出发，经武庙闸、台菱堤后回解放门；纯步行约1.3公里，其他时间用于停留。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "核对解放门湖岸短环线",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.7915%2C%22lat%22%3A32.064285%7D%2C%7B%22lon%22%3A118.79398003422243%2C%22lat%22%3A32.06456140587504%7D%2C%7B%22lon%22%3A118.79299040220508%2C%22lat%22%3A32.06724276854878%7D%2C%7B%22lon%22%3A118.7915%2C%22lat%22%3A32.064285%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "from": "解放门 · 湖岸环线终点",
+    "to": "新街口站20口 · 散场",
+    "planningMinutes": 50,
+    "departBy": "17:15",
+    "arriveBy": "18:05",
+    "bufferMinutes": 15,
+    "estimates": {
+      "transit": {
+        "minutes": 32,
+        "meters": 4871,
+        "walkingMeters": 1492,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      },
+      "taxi": {
+        "minutes": 15,
+        "meters": 4148,
+        "checkedAt": "2026-11-20T12:27:31.003Z"
+      }
+    },
+    "options": {
+      "transit": {
+        "steps": [
+          {
+            "text": "先从解放门 · 湖岸环线终点步行到鸡鸣寺地铁站-5口，再按站内线路指引乘车。服务计距含进出站，本段总步行1492米。",
+            "walkFrom": {
+              "name": "解放门 · 湖岸环线终点",
+              "wgs84": [
+                118.7915,
+                32.064285
+              ],
+              "gcj02": [
+                118.796693,
+                32.062217
+              ],
+              "locationSource": "https://map.baidu.com/poi/d3ef51ec0b9f884cc8213d2c"
+            },
+            "walkTo": {
+              "name": "鸡鸣寺地铁站-5口",
+              "wgs84": [
+                118.79148080854905,
+                32.0597349016952
+              ],
+              "locationSource": "https://map.baidu.com/poi/9cc442aa3cd9f11dcafa5fea"
+            }
+          },
+          {
+            "text": "4号线 · 龙江方向，乘1站，从鸡鸣寺到鼓楼。"
+          },
+          {
+            "text": "在鼓楼站内步行231米换乘。"
+          },
+          {
+            "text": "1号线 · 中国药科大学方向，乘2站，从鼓楼到新街口。"
+          },
+          {
+            "text": "在新街口站按20口出站，回到集合点。"
+          }
+        ],
+        "metro": [
+          {
+            "number": "4",
+            "color": "#786DAF"
+          },
+          {
+            "number": "1",
+            "color": "#01A2E2"
+          }
+        ]
+      },
+      "taxi": {
+        "steps": [
+          {
+            "text": "从本段起点的地面可停车位置联系司机，终点选择新街口站20口 · 散场；实际接驾点在App内确认。"
+          }
+        ],
+        "metro": []
+      }
+    },
+    "evidence": [
+      {
+        "title": "百度公共交通原始查询",
+        "url": "https://map.baidu.com/?qt=bt&c=315&sc=315&ec=315&sn=1%24%24d3ef51ec0b9f884cc8213d2c%24%2413225246.31%2C3749420.19%24%24%E8%A7%A3%E6%94%BE%E9%97%A8+%C2%B7+%E6%B9%96%E5%B2%B8%E6%95%A3%E6%AD%A5%E7%BB%88%E7%82%B9%24%24%24%24%24%24&en=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E6%95%A3%E5%9C%BA%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "百度行车原始查询",
+        "url": "https://map.baidu.com/?qt=nav&c=315&sc=315&ec=315&sn=1%24%24d3ef51ec0b9f884cc8213d2c%24%2413225246.31%2C3749420.19%24%24%E8%A7%A3%E6%94%BE%E9%97%A8+%C2%B7+%E6%B9%96%E5%B2%B8%E6%95%A3%E6%AD%A5%E7%BB%88%E7%82%B9%24%24%24%24%24%24&en=1%24%24378248d5c5a2dcb3df1e52c4%24%2413223547.96%2C3746757.15%24%24%E6%96%B0%E8%A1%97%E5%8F%A3%E7%AB%9920%E5%8F%A3+%C2%B7+%E6%95%A3%E5%9C%BA%24%24%24%24%24%24&sy=0&bttp=0&da_src=shareurl"
+      },
+      {
+        "title": "地图道路轨迹（OSM路由）",
+        "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lon%22%3A118.7915%2C%22lat%22%3A32.064285%7D%2C%7B%22lon%22%3A118.7762%2C%22lat%22%3A32.044045%7D%5D%2C%22costing%22%3A%22auto%22%2C%22units%22%3A%22kilometers%22%7D"
+      },
+      {
+        "title": "核对进站口：鸡鸣寺地铁站-5口",
+        "url": "https://map.baidu.com/poi/9cc442aa3cd9f11dcafa5fea"
+      }
+    ]
+  }
+]

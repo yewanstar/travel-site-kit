@@ -1,0 +1,25 @@
+{
+  "name": "travel-site",
+  "version": "1.2.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "weather": "node scripts/weather.mjs",
+    "routes": "node scripts/routes.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "audit:content": "node scripts/content-audit.mjs",
+    "test:full-case": "node tests/full-case.mjs && node tests/map-filter.mjs",
+    "test:map": "node tests/map-filter.mjs"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "gcoord": "1.0.6"
+  }
+}

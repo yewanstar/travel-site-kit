@@ -1,0 +1,11 @@
+import {createServer} from 'node:http';
+import {readFile,mkdir} from 'node:fs/promises';
+import {resolve,extname,sep} from 'node:path';
+import {DatabaseSync} from 'node:sqlite';
+import worker from '../worker/index.js';
+await mkdir('.local',{recursive:true});const db=new DatabaseSync('.local/packing.sqlite');
+if(!db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='packing_lists'").get())db.exec(await readFile('migrations/0001_packing.sql','utf8'));
+const adapt=(sql,args=[])=>({bind(...values){return adapt(sql,values)},async first(){return db.prepare(sql).get(...args)||null},async all(){return {results:db.prepare(sql).all(...args)}},run(){return db.prepare(sql).run(...args)}});
+const env={DB:{prepare:adapt,batch(statements){db.exec('BEGIN');try{const out=[];for(const s of statements)out.push(s.run());db.exec('COMMIT');return out}catch(e){db.exec('ROLLBACK');throw e}}},ASSETS:{async fetch(request){const path=decodeURIComponent(new URL(request.url).pathname),root=resolve('dist/client'),file=resolve(root,'.'+(path==='/'?'/index.html':path));if(!file.startsWith(root+sep))return new Response('Not found',{status:404});try{const body=await readFile(file);return new Response(body,{headers:{'Content-Type':({'html':'text/html; charset=utf-8','js':'text/javascript; charset=utf-8','css':'text/css; charset=utf-8','json':'application/json; charset=utf-8','svg':'image/svg+xml','png':'image/png','webp':'image/webp','jpg':'image/jpeg'})[extname(file).slice(1)]||'application/octet-stream'}})}catch{return new Response('Not found',{status:404})}}}};
+const port=Number(process.env.PORT||8771);
+createServer(async(req,res)=>{try{const chunks=[];for await(const chunk of req)chunks.push(chunk);const body=Buffer.concat(chunks);const request=new Request(`http://127.0.0.1:${port}${req.url}`,{method:req.method,headers:req.headers,...(body.length?{body}:{} )});const result=await worker.fetch(request,env);res.writeHead(result.status,Object.fromEntries(result.headers));res.end(Buffer.from(await result.arrayBuffer()))}catch(e){console.error(e);res.writeHead(500);res.end('Preview error')}}).listen(port,'127.0.0.1',()=>console.log(`本地预览 http://127.0.0.1:${port}；本地数据库独立于线上，Ctrl+C停止。`));

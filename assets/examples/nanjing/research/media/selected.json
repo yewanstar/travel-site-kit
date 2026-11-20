@@ -1,0 +1,47 @@
+[
+  {
+    "id": "qinhuai-night",
+    "src": "images/qinhuai-night.jpg",
+    "alt": "夫子庙秦淮河夜景",
+    "source": "https://commons.wikimedia.org/wiki/File:Confucius_Temple_and_Qinhuai_River,_Nanjing_Night.jpg",
+    "credit": "Dick Rochester；等比缩放，未裁切",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "id": "xuanwu-lake",
+    "src": "images/xuanwu-lake.jpg",
+    "alt": "玄武湖和紫金山",
+    "source": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg",
+    "credit": "Windmemories；等比缩放，未裁切",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "minglou",
+    "src": "images/minglou.jpg",
+    "alt": "明孝陵明楼",
+    "source": "https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_-_Ming_Lou_-_P1060537.JPG",
+    "credit": "User:Vmenkov；等比缩放，未裁切",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "seven-sages",
+    "src": "images/seven-sages.jpg",
+    "alt": "竹林七贤与荣启期砖画",
+    "source": "https://commons.wikimedia.org/wiki/File:Seven_Sages_of_the_Bamboo_Grove_1.Nanjing_Museum.jpg",
+    "credit": "Prof. Gary Lee Todd；等比缩放，未裁切",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "mendong-gate",
+    "src": "images/mendong-gate.jpg",
+    "alt": "老门东牌坊",
+    "source": "https://commons.wikimedia.org/wiki/File:Laomendong_Gate,_202207.jpg",
+    "credit": "A Chinese user；等比缩放，未裁切",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+]

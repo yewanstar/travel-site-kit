@@ -1,0 +1,85 @@
+{
+  "xinjie": {
+    "name": "新街口站20口 · 集合",
+    "uid": "378248d5c5a2dcb3df1e52c4",
+    "bdmc": [
+      13223547.96,
+      3746757.15
+    ],
+    "wgs84": [
+      118.7762,
+      32.044045
+    ],
+    "gcj02": [
+      118.781412,
+      32.041998
+    ],
+    "locationSource": "https://map.baidu.com/poi/378248d5c5a2dcb3df1e52c4",
+    "locationCheckedAt": "2026-11-20T12:26:43.432Z",
+    "id": "d1-start",
+    "guide": {
+      "title": "出发安排",
+      "intro": "在新街口站20口地面会合；先吃早饭再进站。这里是本案例的集合点，不是已预订酒店。",
+      "steps": [
+        {
+          "title": "先完成预约",
+          "text": "南京博物院必须约到11月21日上午场再执行今天的进馆计划；携带预约证件原件。"
+        },
+        {
+          "title": "提前准备乘车方式",
+          "text": "同行两人各自准备地铁乘车码或车票，过闸机前确认2号线经天路方向。"
+        }
+      ]
+    },
+    "kind": "anchor",
+    "shortName": "新街口20口"
+  },
+  "ming": {
+    "name": "明故宫地铁站-1口",
+    "wgs84": [
+      118.81528687235348,
+      32.04149210354342
+    ],
+    "locationSource": "https://map.baidu.com/poi/6cbb09a341014d86b04c49a1"
+  },
+  "daxing": {
+    "name": "大行宫地铁站-3口",
+    "wgs84": [
+      118.78984407218326,
+      32.04284810713457
+    ],
+    "locationSource": "https://map.baidu.com/poi/1ac87318ab451cfe4d554724"
+  },
+  "wuding": {
+    "name": "武定门地铁站-2口",
+    "wgs84": [
+      118.7890078339819,
+      32.01489587021478
+    ],
+    "locationSource": "https://map.baidu.com/poi/3dd3d14d18d53733f33cbafa"
+  },
+  "sanshan": {
+    "name": "三山街·工商银行地铁站-4口",
+    "wgs84": [
+      118.77628910251455,
+      32.02382551813225
+    ],
+    "locationSource": "https://map.baidu.com/poi/162c530b3689579522f017e5"
+  },
+  "muxu": {
+    "name": "苜蓿园地铁站-1口",
+    "wgs84": [
+      118.83043903768665,
+      32.04257490602443
+    ],
+    "locationSource": "https://map.baidu.com/poi/9d3089a7f447d3d5eb1e97e7"
+  },
+  "jiming": {
+    "name": "鸡鸣寺地铁站-5口",
+    "wgs84": [
+      118.79148080854905,
+      32.0597349016952
+    ],
+    "locationSource": "https://map.baidu.com/poi/9cc442aa3cd9f11dcafa5fea"
+  }
+}
