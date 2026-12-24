@@ -1,12 +1,28 @@
-![南京两日。秦淮河夜景和手机路书首页](docs/plates/nanjing.jpg)
+[![南京两日，玄武湖畔翻开手机路书](docs/plates/live.jpg)](https://yewanstar.github.io/travel-site-kit/)
 
-[English](docs/english.md) · [本地试用](#在本地打开路书) · [完整长图](docs/nanjing-full-page.png) · [手机实测](docs/gallery.md#手机实测)
+[打开南京路书](https://yewanstar.github.io/travel-site-kit/)　·　[试试晚走五分钟](https://yewanstar.github.io/travel-site-kit/?day=2&segment=5&leave=17:20#decision)　·　[用自己的行程单](#换一座城市)　·　[在本地运行](#在本地打开路书)　·　[English](docs/english.md)
 
 # 把行程单做成手机路书
 
-出发前，我想看两天能逛哪些地方。出了地铁，我只想知道该走哪个口。
+**Travel Site Kit** 把行程单做成一份能发给同伴的网页。出发前按预约倒推时间，路上跟着地图找出口，临时晚走几分钟也能换走法。
 
-我把这两个时刻放进了 **Travel Site Kit**。把行程单和预约时间交给编程助手，它会用这套 Skill 生成一份可以分享的网页。下面这趟南京之行，从新街口出发，第一天去南博、逛秦淮，第二天走明孝陵、看玄武湖。
+约好 **18:05** 在新街口站 20 口见，还想在玄武湖边坐五分钟。[试试 17:20 从解放门走](https://yewanstar.github.io/travel-site-kit/?day=2&segment=5&leave=17:20#decision)，坐地铁预计 **17:52** 到。时间赶得上，原本想留的 15 分钟缓冲还差 2 分钟。
+
+选「打车」，预计 **17:35** 到。点「更新并查看地图」，地图上只留下这段返程。再点「分享」，复制消息和链接，朋友打开就能看到你选的时间和走法。
+
+[![对比地铁和打车，再复制发给同伴的消息](docs/plates/route-change.jpg)](https://yewanstar.github.io/travel-site-kit/?day=2&segment=5&leave=17:20#decision)
+
+## 换一座城市
+
+在 Codex 项目里用 [Skills CLI](https://github.com/vercel-labs/skills) 安装（Node.js 22.20+），或让能读写文件、运行命令的助手直接读取仓库里的 [SKILL.md](SKILL.md)。
+
+```sh
+npx skills add yewanstar/travel-site-kit -a codex
+```
+
+把下面这段话和行程单一起发给助手。
+
+> 用 $travel-site-kit 给我们俩做一份杭州两日路书。日期见附件，第一天 10 点约了博物馆。优先坐地铁，写清出口和最后一段步行怎么走。按预约时间倒推每段最晚几点出发。下雨时给一条备选路线。加上分时天气、日落和共享行李清单。试一次晚走五分钟，给出能赶上预约的走法和发给同伴的消息。在新目录生成网站并做手机预览。
 
 ## 第一天，地铁坐到哪一站？
 
@@ -42,7 +58,7 @@
 
 **大约 25 分钟，17:15 前动身。** 查到的 32 分钟已经包括步行和换乘。我又留了 15 分钟缓冲，合计 47 分钟。把提醒提前到 17:15，路上就有了 50 分钟。
 
-想多看五分钟湖景？试试[把出发时间推迟五分钟](references/full-example.md#把出发时间推迟五分钟)，让内容检查找出少掉的两分钟。
+[试算另一种走法](https://yewanstar.github.io/travel-site-kit/?day=2&segment=5&leave=17:20#decision) · [看路书怎样检查每段预留时间](references/full-example.md#把出发时间推迟五分钟)
 
 ## 在本地打开路书
 
@@ -54,10 +70,7 @@ cd travel-site-kit
 node scripts/init.mjs ../my-nanjing-trip --example nanjing
 cd ../my-nanjing-trip
 npm ci
-npm run doctor
-npm run audit:content
 npm run build
-npm test
 npm run dev
 ```
 
@@ -65,21 +78,7 @@ npm run dev
 
 [逐屏看路书](docs/gallery.md) · [查看 12 次到达和 10 段交通](assets/examples/nanjing/trip.json) · [安装与复现](references/reproduce.md)
 
-## 换一座城市
-
-在 Codex 项目里用 [Skills CLI](https://github.com/vercel-labs/skills) 安装（Node.js 22.20+），或让能读写文件、运行命令的助手直接读取仓库里的 [SKILL.md](SKILL.md)。
-
-```sh
-npx skills add yewanstar/travel-site-kit -a codex
-```
-
-把下面这段话和行程单一起发给助手。
-
-> 用 $travel-site-kit 给我们俩做一份杭州两日路书。日期见附件，第一天 10 点约了博物馆。优先坐地铁，写清出口和最后一段步行怎么走。按预约时间倒推每段最晚几点出发。下雨时给一条备选路线。加上分时天气、日落和共享行李清单，先在新目录本地预览。
-
 南京案例按 2026 年 11 月 20 日的资料编排。换日期时，先[更新预约、开放时间和天气](references/content.md)。在手机上安装高德并允许浏览器跳转，就能从路书打开导航。[自动查路线](references/dependencies.md)使用自己的高德 Web 服务密钥。[跨设备同步清单](references/deployment.md)使用自己的共享服务。
-
-同一段返程，我还做成了[一页能改时间的 PPT](https://github.com/yewanstar/ppt-image-hybrid-rebuild)。下载练习稿，试着把出发和到达都提前十分钟。
 
 [代码许可 MIT](LICENSE) · [照片、地图和图解署名](assets/examples/nanjing/IMAGES.md) · [设计参考和资料来源](docs/参考来源与补充说明.txt)
 

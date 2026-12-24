@@ -1,0 +1,71 @@
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+const {chromium}=createRequire(import.meta.url)('../tools/node_modules/playwright');
+const origin=process.env.TEST_ORIGIN||'http://127.0.0.1:8771/';
+const browser=await chromium.launch({headless:true});
+try {
+  const ctx=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce',
+    permissions:['clipboard-read','clipboard-write']});
+  const page=await ctx.newPage(), errors=[];
+  page.on('pageerror',error=>errors.push(error.message));
+  await page.goto(origin,{waitUntil:'domcontentloaded'});
+  const get=selector=>page.locator(selector);
+  const active=selector=>get(selector+' [aria-pressed="true"]').innerText();
+  const chooseTaxi=()=>get('[data-via=taxi]').click();
+  await get('#rehearsal').click();
+  assert.equal(await get('#decision-time').inputValue(),'17:20');
+  assert.match(await get('[data-via=transit]').innerText(),/17:52[\s\S]*缓冲差 2 分钟/);
+  await chooseTaxi();
+  await page.keyboard.press('Escape');
+  assert.match(await active('#dates'),/第一天/);
+  await get('.chapter').nth(1).click();
+  const route='#route-1-4';
+  await get(route+'>details>summary').click();
+  await get(route+' .check-leg').click();
+  assert.equal(await get('#decision-time').inputValue(),'17:15');
+  await get('#decision-time').fill('1640');
+  assert.match(await get('#decision [role=alert]').innerText(),/16:50/);
+  await get('#decision-time').fill('1740');
+  assert.match(await get('.verdict').innerText(),/打车还能赶上/);
+  await chooseTaxi();
+  await get('#decision-time').fill('1751');
+  assert.match(await get('.decision-copy').textContent(),/晚 1 分钟/);
+  await get('.reset-time').click();
+  await get('[aria-label="晚 5 分钟"]').click();
+  await chooseTaxi();
+  assert.match(await get('.group-actions a').getAttribute('href'),/mode=car/);
+  await get('.group-actions button').click();
+  assert.match(await get('#active-route').innerText(),/17:20.*打车.*17:35/);
+  assert.match(await get('#overview .deadline').last().innerText(),/17:20/);
+  assert.equal(await active('#map-routes'),'5 → 6');
+  assert.deepEqual(await get('#map .map-pin').allTextContents(),['5','6']);
+  await get('#transport button').last().click();
+  assert.equal(await active(route+' .route-modes'),'打车');
+  await get(route+' .route-modes button').first().click();
+  assert.match(await get('#active-route').innerText(),/17:20.*17:52/);
+  await get(route+' .route-modes button').last().click();
+  await page.getByRole('button',{name:'分享',exact:true}).click();
+  await get('.send').click();
+  await page.waitForFunction(()=>document.querySelector('.copy-status').textContent.includes('已复制'));
+  const copy=await page.evaluate(()=>navigator.clipboard.readText());
+  assert.match(copy,/17:20.*解放门.*打车.*新街口站 20 口.*17:35.*18:05/);
+  if (copy.includes('https://')){
+    const link=new URL(copy.split('\n').at(-1));
+    assert.equal(link.origin,new URL(origin).origin);
+    assert.equal(link.pathname,new URL(origin).pathname);
+    const other=await browser.newPage();
+    await other.goto(link.href,{waitUntil:'domcontentloaded'});
+    await other.locator('#decision[open]').waitFor();
+    assert.equal(await other.locator('#decision-time').inputValue(),'17:20');
+    assert.match(await other.locator('.decision-choice[aria-pressed=true]').innerText(),/打车[\s\S]*17:35/);
+    await other.close();
+  }
+  await page.keyboard.press('Escape');
+  await get('#active-route button').last().click();
+  assert.equal(await get('#active-route').isVisible(),false);
+  assert.match(await get('#overview .deadline').last().innerText(),/17:15/);
+  assert.deepEqual(errors,[]);
+  console.log('PASS 取消、最短停留、换走法、改约、单段地图、分享、撤销。',copy);
+} finally {
+  await browser.close();
+}

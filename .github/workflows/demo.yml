@@ -1,0 +1,51 @@
+name: Publish Nanjing example
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/demo.yml
+      - 'assets/template/**'
+      - 'assets/examples/nanjing/**'
+      - scripts/init.mjs
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Build a static guide with local packing
+        run: |
+          node scripts/init.mjs "$RUNNER_TEMP/nanjing" --example nanjing --local
+          cd "$RUNNER_TEMP/nanjing"
+          npm ci --ignore-scripts
+          npm test
+          npm run audit:content
+          npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/nanjing/dist/client
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment

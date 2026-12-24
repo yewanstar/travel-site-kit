@@ -1,4 +1,4 @@
-![A night on the Qinhuai River and the mobile itinerary for Nanjing](plates/nanjing.jpg)
+[![Two days in Nanjing](plates/live.jpg)](https://yewanstar.github.io/travel-site-kit/)
 
 [简体中文](../README.md) · [Full itinerary](nanjing-full-page.png) · [Screen gallery](gallery.md) · [SKILL.md](../SKILL.md)
 
@@ -7,6 +7,12 @@
 You enter the Ming Xiaoling Mausoleum through Gate 3 and leave through Gate 7. Where should the route to lunch begin?
 
 I built **Travel Site Kit** around details like this. Give a coding agent your dates, bookings and travel plans. It builds a mobile site you can share with your group, with separate arrival and departure points for each stop.
+
+[Open the guide](https://yewanstar.github.io/travel-site-kit/) · [Try a 17:20 departure](https://yewanstar.github.io/travel-site-kit/?day=2&segment=5&leave=17:20#decision)
+
+We are due at Xinjiekou Station at **18:05**. Can we stay by the lake five minutes longer? Leaving at **17:20** gets us there at **17:52** by transit, two minutes short of our 15-minute buffer. A taxi gets us there at **17:35**. Choose 打车, expand 发给同行的人 to copy a link with the new plan, or select 更新并查看地图 to see the route on the map.
+
+[![Compare transit and taxi times and copy the meeting details](plates/route-change.jpg)](https://yewanstar.github.io/travel-site-kit/?day=2&segment=5&leave=17:20#decision)
 
 ## Day one · Find the right exit
 

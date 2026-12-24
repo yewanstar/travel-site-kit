@@ -12,6 +12,16 @@ console.log('已生成dist/client静态网站及dist/server共享清单服务。
 // Every generated HTML refers to the exact JS/CSS content it was built with.
 const {createHash}=await import('node:crypto');
 const digest=value=>createHash('sha256').update(value).digest('hex').slice(0,16);
+// Version nested ES imports before hashing the entry point.
+for(const name of ['decision.js','app.js']){
+ const path='dist/client/'+name;
+ let source=await readFile(path,'utf8');
+ for(const [,dep] of source.matchAll(/from '\.\/([a-z]+\.js)'/g)){
+  const version=digest(await readFile('dist/client/'+dep));
+  source=source.replace("'./"+dep+"'", "'./"+dep+"?v="+version+"'");
+ }
+ await writeFile(path,source);
+}
 let html=await readFile('dist/client/index.html','utf8');
 const refs=[...html.matchAll(/(?:src|href)="([^"?#]+\.(?:js|css))(?:\?[^"#]*)?"/g)];
 for(const match of refs){const name=match[1];if(/^https?:/.test(name))continue;const version=digest(await readFile('dist/client/'+name));html=html.replace(match[0],match[0].replace(/"[^"]+"$/, '"'+name+'?v='+version+'"'));}
