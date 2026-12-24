@@ -1,33 +1,31 @@
-# travel-site-kit · 旅行网站 Skill
+![旅行网站 · Travel Site Kit](docs/cover.png)
 
-把旅行计划做成一个方便在路上查看的网站。每天的路线、交通、天气、景点背景和行李清单，放在一起。
+[English](docs/english.md) · [南京案例](#南京两日) · [运行](#本地运行) · [图库](docs/gallery.md) · [SKILL.md](SKILL.md)
 
-![旅行网站首页](docs/screenshots/01-首页.png)
+# 把行程做成手机路书
 
-## 能做什么
+下一站从哪个门进，几点前必须走，怎么到那里？**Travel Site Kit** 把行程排成手机上能直接用的路书。点开一段路就能看地图、换乘和步行步骤，还能跳转高德导航。
 
-- **高德跳转**：按每段行程打开打车、公共交通或步行入口，带上对应地点。
-- **当天路线**：按到访顺序编号，展示方向，单独查看某一段。
-- **景区地图**：结合真实地图和来源安排园内游览。
-- **景点背景**：默认折叠，点开阅读，保留原文链接。
-- **时间安排**：保留预约窗口，提醒最晚什么时候出发。
-- **天气日落**：展示每天不同时段的天气、温度和日落。
-- **行李清单**：添加、勾选、删除，刷新后保留；可配置多人共享。
-- **酒店菜单**：查看地图位置，复制完整店名或地址。
+<a href="docs/screenshots/01-首页.png"><img src="docs/screenshots/01-首页.png" width="32%" alt="南京两日首页和分时天气"></a>
+<a href="docs/screenshots/02-当天路线.png"><img src="docs/screenshots/02-当天路线.png" width="32%" alt="当天路线按到访顺序编号"></a>
+<a href="docs/screenshots/03-交通导航.png"><img src="docs/screenshots/03-交通导航.png" width="32%" alt="选择打车、公共交通或步行"></a>
 
-高德跳转请在手机浏览器中打开生成的网站，再点击对应链接。截图和长图只用于展示。
+[放大看完整路书](docs/nanjing-full-page.png) · [查看高德跳转实测](docs/gallery.md#手机实测)
 
-## 交给 AI 使用
+## 南京两日
 
-把这个仓库链接发给能联网、读写文件和运行命令的 AI：
+仓库带了一份可以本地运行的南京行程。两天安排了 **12 次到达、10 段交通**，往返同一地点也分别编号。
 
-> 请下载 https://github.com/yewanstar/travel-site-kit ，读取 SKILL.md 和 references/dependencies.md，检查并安装依赖。先问我目的地、日期、已预约的景点和交通偏好，再在新目录制作旅行网站。先本地验证，发布时使用我自己的账号和资源。
+- **第一天**从新街口出发，上午逛南京博物院，中午去科巷，下午逛老门东，傍晚去文德桥看秦淮河。
+- **第二天**从明孝陵 3 号门进、7 号门出。下午从解放门进入玄武湖，经武庙闸、台菱堤回到解放门，全程步行约 1.3 公里。
 
-Codex 用户也可以将完整仓库安装到自己的技能目录，例如 `~/.codex/skills/travel-site-kit`。其他 AI 可直接读取仓库中的 SKILL.md，按说明执行。
+**返程为什么留 50 分钟？** 第二天要在 18:05 前回到新街口。公共交通预计 32 分钟，加上 15 分钟缓冲，原来留的 45 分钟就少了 2 分钟。路书把出发提醒提前到 **17:15**。在[行程数据](assets/examples/nanjing/trip.json)里搜索 `d2-end` 就能对照最后一段。
 
-## 本地查看南京案例
+这是[南京示例](references/full-example.md)整理时的资料快照。预约仍待完成，实际出行请重新核对开放时间、交通和天气。
 
-需要 Node.js 22.13 或以上版本及 npm。克隆仓库后执行：
+## 本地运行
+
+准备 Git、Node.js 22.13 或以上版本和 npm。复现南京案例无需地图密钥或云账号。
 
 ```sh
 git clone https://github.com/yewanstar/travel-site-kit.git
@@ -42,42 +40,42 @@ npm test
 npm run dev
 ```
 
-打开最后输出的本地网址。南京行程是虚构的演示案例，展示网站能力，不代表作者的真实出行安排。日期、天气和资料为案例整理时的快照。
+在浏览器打开终端给出的本地地址。试着在路线图里只选一段，再切回全天。行李清单支持添加、勾选和删除，刷新页面后仍会保留。
 
-自己的旅行请换成实际目的地、日期和预约信息。多人清单部署及其他环境的安装方式见 [依赖和安装](references/dependencies.md)、[发布指南](references/deployment.md) 和 [复现说明](references/reproduce.md)。
+## 换成自己的目的地
 
-## 效果图
+在项目目录用 [Skills CLI](https://github.com/vercel-labs/skills)（Node.js 22.20+）安装到 Codex，或让能读写文件、执行命令的助手直接读本仓库的 [SKILL.md](SKILL.md)。
 
-| 高德跳转 | 当天路线 |
+```sh
+npx skills add yewanstar/travel-site-kit -a codex
+```
+
+把城市、日期和预约换成自己的信息，再把下面这段发给助手。
+
+```text
+用 $travel-site-kit 做杭州两日路书。
+日期见行程单，两人同行，以地铁为主。
+第一天 10 点已约博物馆。
+标出每段最晚出发时间和景区进出口。
+下雨时请给出备选路线。
+加上分时天气、日落和共享行李清单。
+景点故事点开再读。
+先在新目录本地验证，暂不发布。
+```
+
+| 想做什么 | 从这里开始 |
 | --- | --- |
-| ![高德跳转](docs/screenshots/03-交通导航.png) | ![当天路线](docs/screenshots/02-当天路线.png) |
+| 调整日期、预约、照片和来源 | [行程数据](references/content.md) · [地图规则](references/maps.md) |
+| 只在一台设备上勾清单 | 初始化时加 `--local`，见[复现说明](references/reproduce.md) |
+| 让同伴在各自手机上同步清单 | 用自己的服务部署共享模式，见[发布指南](references/deployment.md) |
+| 自动查询路线或更新天气 | [依赖和在线服务](references/dependencies.md) |
 
-| 景区地图 | 景点背景 |
-| --- | --- |
-| ![景区地图](docs/screenshots/04-景区地图.png) | ![景点背景](docs/screenshots/05-景点背景.png) |
+高德跳转需要在手机浏览器中点击网页链接。截图仅作展示。默认地图底图联网加载，自动查询高德路线需要自己的 Web 服务密钥。
 
-| 出发提醒 | 天气日落 |
-| --- | --- |
-| ![出发提醒](docs/screenshots/08-最晚出发.png) | ![天气日落](docs/screenshots/07-天气日落.png) |
+## 来源
 
-![行李清单](docs/screenshots/06-行李清单.png)
+设计参考了 [frontend-design](https://github.com/julianoczkowski/designer-skills/blob/main/frontend-design/SKILL.md)、[MapLibre 制图指南](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-cartography/SKILL.md) 和 [OpenAI Skill Creator](https://github.com/openai/skills/tree/main/skills/.system/skill-creator)。项目代码采用 [MIT 许可](LICENSE)。照片和其他素材遵循[原始署名](assets/examples/nanjing/IMAGES.md)及[各自许可](docs/参考来源与补充说明.txt)。
 
-### 手机跳转实测和酒店菜单
+---
 
-下面是苏州功能测试截图，展示浏览器跳转高德后的页面以及酒店菜单；随 Skill 提供的完整案例是南京演示行程。
-
-| 高德打车 | 高德公共交通 |
-| --- | --- |
-| ![高德打车](docs/screenshots/10-高德打车实测.png) | ![高德公共交通](docs/screenshots/11-高德公共交通实测.png) |
-
-![酒店菜单](docs/screenshots/09-酒店菜单.png)
-
-[查看完整网页长图](docs/nanjing-full-page.png) · [参考来源与补充说明](docs/参考来源与补充说明.txt)
-
-## 参考的 Skill
-
-- [frontend-design · designer-skills](https://github.com/julianoczkowski/designer-skills/blob/main/frontend-design/SKILL.md)：视觉方向和网页排版。
-- [maplibre-cartography · MapLibre](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-cartography/SKILL.md)：地图标注、图层和可读性参考。
-- [skill-creator · OpenAI](https://github.com/openai/skills/tree/main/skills/.system/skill-creator)：Skill 组织和制作辅助。
-
-许可、图片署名、其他参考、依赖和验证范围统一见 [参考来源与补充说明](docs/参考来源与补充说明.txt)。本项目代码采用 [MIT License](LICENSE)，第三方素材遵循各自许可。
+**Yewanstar**　**旅行网站** · [客户汇报](https://github.com/yewanstar/client-ppt-workflow) · [PPT 还原](https://github.com/yewanstar/ppt-image-hybrid-rebuild) · [标书编制](https://github.com/yewanstar/bid-writing) · [文档检索](https://github.com/yewanstar/read-local-documents) · [阅读室](https://github.com/yewanstar/reading-journal-workflow)
