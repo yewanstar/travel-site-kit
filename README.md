@@ -2,15 +2,17 @@
 
 [English](docs/english.md) · [南京案例](#南京两日) · [运行](#本地运行) · [图库](docs/gallery.md) · [SKILL.md](SKILL.md)
 
-# 把行程做成手机路书
+# 一份能导航的手机路书
 
-下一站从哪个门进，几点前必须走，怎么到那里？**Travel Site Kit** 把行程排成手机上能直接用的路书。点开一段路就能看地图、换乘和步行步骤，还能跳转高德导航。
+把行程单和预约时间交给 **Travel Site Kit**，让编程助手生成一份可以分享的旅行网页。点开下一站，就能看到从哪个门进、最晚几点出发，还能跳转高德导航。
+
+这款 Agent Skill 适合国内短途自由行。仓库附带的[南京两日示例](#本地运行)可以在本地运行，无需地图密钥。
 
 <a href="docs/screenshots/01-首页.png"><img src="docs/screenshots/01-首页.png" width="32%" alt="南京两日首页和分时天气"></a>
 <a href="docs/screenshots/02-当天路线.png"><img src="docs/screenshots/02-当天路线.png" width="32%" alt="当天路线按到访顺序编号"></a>
 <a href="docs/screenshots/03-交通导航.png"><img src="docs/screenshots/03-交通导航.png" width="32%" alt="选择打车、公共交通或步行"></a>
 
-[放大看完整路书](docs/nanjing-full-page.png) · [查看高德跳转实测](docs/gallery.md#手机实测)
+点图可放大 · [看完整路书](docs/nanjing-full-page.png) · [高德实测](docs/gallery.md#手机实测)
 
 ## 南京两日
 
@@ -44,7 +46,7 @@ npm run dev
 
 ## 换成自己的目的地
 
-在项目目录用 [Skills CLI](https://github.com/vercel-labs/skills)（Node.js 22.20+）安装到 Codex，或让能读写文件、执行命令的助手直接读本仓库的 [SKILL.md](SKILL.md)。
+在 Codex 项目目录里运行下面的 [Skills CLI](https://github.com/vercel-labs/skills) 命令（Node.js 22.20+）。其他能读写文件、执行命令的助手可以直接读完整仓库里的 [SKILL.md](SKILL.md)。
 
 ```sh
 npx skills add yewanstar/travel-site-kit -a codex
@@ -70,7 +72,7 @@ npx skills add yewanstar/travel-site-kit -a codex
 | 让同伴在各自手机上同步清单 | 用自己的服务部署共享模式，见[发布指南](references/deployment.md) |
 | 自动查询路线或更新天气 | [依赖和在线服务](references/dependencies.md) |
 
-高德跳转需要在手机浏览器中点击网页链接。截图仅作展示。默认地图底图联网加载，自动查询高德路线需要自己的 Web 服务密钥。
+请在手机浏览器里点网页上的导航链接。能否打开高德 App 取决于手机是否安装高德、是否允许跳转。默认地图底图联网加载，自动查询高德路线需要自己的 Web 服务密钥。
 
 ## 来源
 

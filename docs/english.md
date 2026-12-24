@@ -1,12 +1,14 @@
 ![Travel Site Kit](cover.png)
 
-[简体中文](../README.md) · [Screenshot gallery](gallery.md) · [Agent instructions](../SKILL.md)
+[简体中文](../README.md) · [Screenshot gallery](gallery.md) · [Agent instructions (ZH)](../SKILL.md)
 
-# A trip plan you can use on the street
+# A travel itinerary you can use on the go
 
-Open a day, select the next leg and see when to leave, which entrance to use and how to get there. The mobile itinerary combines route maps, Amap links, timed reservations, weather, sunset and a packing list.
+Travel Site Kit is an Agent Skill that turns trip notes and booking times into a mobile website for short trips in China. Open the next stop to see which gate to use, when to leave and how to get there. Each leg includes a link to Amap for directions.
 
-<img src="screenshots/01-首页.png" width="32%" alt="Nanjing itinerary"> <img src="screenshots/02-当天路线.png" width="32%" alt="Route for the day"> <img src="screenshots/03-交通导航.png" width="32%" alt="Travel options">
+<a href="screenshots/01-首页.png"><img src="screenshots/01-首页.png" width="32%" alt="Nanjing itinerary"></a> <a href="screenshots/02-当天路线.png"><img src="screenshots/02-当天路线.png" width="32%" alt="Route for the day"></a> <a href="screenshots/03-交通导航.png"><img src="screenshots/03-交通导航.png" width="32%" alt="Travel options"></a>
+
+Tap a screenshot to zoom in, or [view the full itinerary](nanjing-full-page.png).
 
 ## Run the Nanjing example
 
@@ -29,7 +31,7 @@ Open the printed local URL. Try filtering the route to a single leg. The two-day
 
 ## Plan another trip
 
-The [Skills CLI](https://github.com/vercel-labs/skills) requires Node.js 22.20+.
+For Codex, run this in your project with [Skills CLI](https://github.com/vercel-labs/skills) (Node.js 22.20+). Other agents can read [SKILL.md](../SKILL.md) from a full checkout.
 
 ```sh
 npx skills add yewanstar/travel-site-kit -a codex
@@ -37,7 +39,7 @@ npx skills add yewanstar/travel-site-kit -a codex
 
 > Use $travel-site-kit to turn my itinerary into a mobile site. Keep my booking times, include entrance and exit gates, add a rain alternative and verify each transfer. Preview locally without publishing.
 
-The sample UI and detailed guides are in Chinese. Recheck conditions and reservations before traveling. Live tiles require a network connection. Amap links open from a phone. For automatic routing, see [service requirements](../references/dependencies.md). For a shared packing list across devices, see [deployment](../references/deployment.md).
+The sample UI and detailed guides are in Chinese. Recheck conditions and reservations before traveling. Live tiles require a network connection. Open navigation links in a mobile browser. Launching Amap depends on the installed app and device permissions. For automatic routing, see [service requirements](../references/dependencies.md). For a shared packing list across devices, see [deployment](../references/deployment.md).
 
 [MIT license for code](../LICENSE) · [Photo credits](../assets/examples/nanjing/IMAGES.md) · [Sources and licenses](参考来源与补充说明.txt)
 
