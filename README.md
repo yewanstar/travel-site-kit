@@ -1,33 +1,52 @@
-![旅行网站 · Travel Site Kit](docs/cover.png)
+![南京两日。秦淮河夜景和手机路书首页](docs/plates/nanjing.jpg)
 
-[English](docs/english.md) · [南京案例](#南京两日) · [运行](#本地运行) · [图库](docs/gallery.md) · [SKILL.md](SKILL.md)
+[English](docs/english.md) · [本地试用](#在本地打开路书) · [完整长图](docs/nanjing-full-page.png) · [手机实测](docs/gallery.md#手机实测)
 
-# 一份能导航的手机路书
+# 把行程单做成手机路书
 
-把行程单和预约时间交给 **Travel Site Kit**，让编程助手生成一份可以分享的旅行网页。点开下一站，就能看到从哪个门进、最晚几点出发，还能跳转高德导航。
+出发前，我想看两天能逛哪些地方。出了地铁，我只想知道该走哪个口。
 
-这款 Agent Skill 适合国内短途自由行。仓库附带的[南京两日示例](#本地运行)可以在本地运行，无需地图密钥。
+我把这两个时刻放进了 **Travel Site Kit**。把行程单和预约时间交给编程助手，它会用这套 Skill 生成一份可以分享的网页。下面这趟南京之行，从新街口出发，第一天去南博、逛秦淮，第二天走明孝陵、看玄武湖。
 
-<a href="docs/screenshots/01-首页.png"><img src="docs/screenshots/01-首页.png" width="32%" alt="南京两日首页和分时天气"></a>
-<a href="docs/screenshots/02-当天路线.png"><img src="docs/screenshots/02-当天路线.png" width="32%" alt="当天路线按到访顺序编号"></a>
-<a href="docs/screenshots/03-交通导航.png"><img src="docs/screenshots/03-交通导航.png" width="32%" alt="选择打车、公共交通或步行"></a>
+## 第一天，地铁坐到哪一站？
 
-点图可放大 · [看完整路书](docs/nanjing-full-page.png) · [高德实测](docs/gallery.md#手机实测)
+![新街口站 20 口进，明故宫站 1 口出，步行到南京博物院南门](docs/plates/transfer.jpg)
 
-## 南京两日
+08:10 前在新街口站 20 口集合。打开「当天地图」，点 **1 → 2**，地图就只显示去南京博物院这一段。坐 2 号线往经天路方向，3 站后在明故宫下车。
 
-仓库带了一份可以本地运行的南京行程。两天安排了 **12 次到达、10 段交通**，往返同一地点也分别编号。
+![两次步行的实际导航入口。第一天从明故宫站走到南博，第二天从解放门走到鸡鸣寺站](docs/plates/details.jpg)
 
-- **第一天**从新街口出发，上午逛南京博物院，中午去科巷，下午逛老门东，傍晚去文德桥看秦淮河。
-- **第二天**从明孝陵 3 号门进、7 号门出。下午从解放门进入玄武湖，经武庙闸、台菱堤回到解放门，全程步行约 1.3 公里。
+去博物院的这段步行，起点是**明故宫站 1 口**。第二天去坐地铁，起点又换成了解放门。我把每一小段的导航放在对应的步骤下面。展开「交通详情」，点「步行到南京博物院 · 南门」，就能接着走。[放大看导航入口](docs/screenshots/03-交通导航.png)
 
-**返程为什么留 50 分钟？** 第二天要在 18:05 前回到新街口。公共交通预计 32 分钟，加上 15 分钟缓冲，原来留的 45 分钟就少了 2 分钟。路书把出发提醒提前到 **17:15**。在[行程数据](assets/examples/nanjing/trip.json)里搜索 `d2-end` 就能对照最后一段。
+## 到了南博，先看一条衣纹
 
-这是[南京示例](references/full-example.md)整理时的资料快照。预约仍待完成，实际出行请重新核对开放时间、交通和天气。
+![竹林七贤与荣启期砖画局部。人物衣纹跨过多道砖缝](docs/plates/museum.jpg)
 
-## 本地运行
+近看是一块块砖，退后几步，衣纹连了起来。这是路书里的一道观察题。打开南博的「景点背景」，找「砖画怎样成为一幅画」。我把这类故事收在景点下面，赶路时先看地图，到了再慢慢读。
 
-准备 Git、Node.js 22.13 或以上版本和 npm。复现南京案例无需地图密钥或云账号。
+## 第二天，从哪扇门去吃饭？
+
+![明孝陵游线。第 1 站从 3 号门进，第 3 站看石象，第 7 站到明楼，第 8 站从 7 号门出](docs/plates/gates.jpg)
+
+早上从 **3 号门** 进明孝陵，沿石象路走到明楼，午饭约在苜蓿园。看图时有两个数字容易混，第 ⑦ 站是明楼，第 ⑧ 站才是 **7 号门**。
+
+点当天地图的 **2 → 3**，起点已经换成「明孝陵7号门」。这里我给一次游览留了两个位置，去程带人找到入口，下一段从出口接上。[看 `exit` 字段怎么写](references/full-example.md#把入口和出口分开写)
+
+## 玄武湖边，还能坐多久？
+
+![玄武湖和紫金山。第二天的路书列出了五段行程的出发时间](docs/plates/lakeside.jpg)
+
+沿湖走完约 1.3 公里，16:50 回到解放门。约好 18:05 在新街口站 20 口散场，中间还有 75 分钟。可以在湖边坐多久再走？
+
+![预留 50 分钟，公共交通预计 32 分钟，缓冲 15 分钟，另余 3 分钟](docs/plates/timing.jpg)
+
+**大约 25 分钟，17:15 前动身。** 查到的 32 分钟已经包括步行和换乘。我又留了 15 分钟缓冲，合计 47 分钟。把提醒提前到 17:15，路上就有了 50 分钟。
+
+想多看五分钟湖景？试试[把出发时间推迟五分钟](references/full-example.md#把出发时间推迟五分钟)，让内容检查找出少掉的两分钟。
+
+## 在本地打开路书
+
+准备 Git、Node.js 22.13+ 和 npm。示例附带南京两天的路线与天气快照，地图底图联网加载。在工作目录运行以下命令，它会新建 `travel-site-kit` 和 `my-nanjing-trip` 两个相邻的目录。
 
 ```sh
 git clone https://github.com/yewanstar/travel-site-kit.git
@@ -42,41 +61,27 @@ npm test
 npm run dev
 ```
 
-在浏览器打开终端给出的本地地址。试着在路线图里只选一段，再切回全天。行李清单支持添加、勾选和删除，刷新页面后仍会保留。
+打开终端显示的本地网址。选「第二天」，在地图下方的列表点 **5 → 6**，再展开「交通详情」，就能看到从解放门走到鸡鸣寺站 5 口、在鼓楼换乘的完整走法。
 
-## 换成自己的目的地
+[逐屏看路书](docs/gallery.md) · [查看 12 次到达和 10 段交通](assets/examples/nanjing/trip.json) · [安装与复现](references/reproduce.md)
 
-在 Codex 项目目录里运行下面的 [Skills CLI](https://github.com/vercel-labs/skills) 命令（Node.js 22.20+）。其他能读写文件、执行命令的助手可以直接读完整仓库里的 [SKILL.md](SKILL.md)。
+## 换一座城市
+
+在 Codex 项目里用 [Skills CLI](https://github.com/vercel-labs/skills) 安装（Node.js 22.20+），或让能读写文件、运行命令的助手直接读取仓库里的 [SKILL.md](SKILL.md)。
 
 ```sh
 npx skills add yewanstar/travel-site-kit -a codex
 ```
 
-把城市、日期和预约换成自己的信息，再把下面这段发给助手。
+把下面这段话和行程单一起发给助手。
 
-```text
-用 $travel-site-kit 做杭州两日路书。
-日期见行程单，两人同行，以地铁为主。
-第一天 10 点已约博物馆。
-标出每段最晚出发时间和景区进出口。
-下雨时请给出备选路线。
-加上分时天气、日落和共享行李清单。
-景点故事点开再读。
-先在新目录本地验证，暂不发布。
-```
+> 用 $travel-site-kit 给我们俩做一份杭州两日路书。日期见附件，第一天 10 点约了博物馆。优先坐地铁，写清出口和最后一段步行怎么走。按预约时间倒推每段最晚几点出发。下雨时给一条备选路线。加上分时天气、日落和共享行李清单，先在新目录本地预览。
 
-| 想做什么 | 从这里开始 |
-| --- | --- |
-| 调整日期、预约、照片和来源 | [行程数据](references/content.md) · [地图规则](references/maps.md) |
-| 只在一台设备上勾清单 | 初始化时加 `--local`，见[复现说明](references/reproduce.md) |
-| 让同伴在各自手机上同步清单 | 用自己的服务部署共享模式，见[发布指南](references/deployment.md) |
-| 自动查询路线或更新天气 | [依赖和在线服务](references/dependencies.md) |
+南京案例按 2026 年 11 月 20 日的资料编排。换日期时，先[更新预约、开放时间和天气](references/content.md)。在手机上安装高德并允许浏览器跳转，就能从路书打开导航。[自动查路线](references/dependencies.md)使用自己的高德 Web 服务密钥。[跨设备同步清单](references/deployment.md)使用自己的共享服务。
 
-请在手机浏览器里点网页上的导航链接。能否打开高德 App 取决于手机是否安装高德、是否允许跳转。默认地图底图联网加载，自动查询高德路线需要自己的 Web 服务密钥。
+同一段返程，我还做成了[一页能改时间的 PPT](https://github.com/yewanstar/ppt-image-hybrid-rebuild)。下载练习稿，试着把出发和到达都提前十分钟。
 
-## 来源
-
-设计参考了 [frontend-design](https://github.com/julianoczkowski/designer-skills/blob/main/frontend-design/SKILL.md)、[MapLibre 制图指南](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-cartography/SKILL.md) 和 [OpenAI Skill Creator](https://github.com/openai/skills/tree/main/skills/.system/skill-creator)。项目代码采用 [MIT 许可](LICENSE)。照片和其他素材遵循[原始署名](assets/examples/nanjing/IMAGES.md)及[各自许可](docs/参考来源与补充说明.txt)。
+[代码许可 MIT](LICENSE) · [照片、地图和图解署名](assets/examples/nanjing/IMAGES.md) · [设计参考和资料来源](docs/参考来源与补充说明.txt)
 
 ---
 

@@ -1,152 +1,112 @@
-旅行网站 Skill｜参考来源与补充说明
-整理日期：2026-11-20
+南京两日 · 设计手记和素材来源
 
-一、通过这个 Skill 可以做什么
+一、两种地图，各用在什么时候
 
-把目的地、日期、固定预约和交通偏好，做成可分享的旅行网站。已有能力包括：
-- 按天组织行程，给到访地点编号，在真实底图上展示路线和方向。
-- 选一段时，只看这一段的起终点；景区内有单独的小地图。
-- 保留预约窗口，在路段卡片强调最晚出发时间。
-- 展示每天早到晚的天气、温度和日落。
-- 景点背景按需展开，并关联现场可以看的细节。
-- 行李可添加、勾选、删除，刷新后保留；可选共享后端实现协作。
-- 酒店可存完整分店名、地址和地图点位，并复制名称或地址。
-- 依赖安装、网站模板和南京完整案例随 Skill 文件夹提供。
+坐地铁时看当天地图。选择一段行程后，地图只显示这一段的路线和出入口。进了景区，切到正文里的园内地图，按游览顺序找石象路和明楼。南博地图标出馆区和入口。进出站步行、轨道和站内衔接各有对应的线型。
 
-二、高德跳转具体方便在哪里
+打车入口把上车点和目的地带给高德。公共交通入口保留这段路的起终点。换乘步骤里的步行链接从对应的出口接到下一站。接驾点、具体车次和费用在高德里确认。
 
-打车：路线已经带上本段上车点与目的地的名称、坐标。打开打车流程时，减少重新搜索上下车地点的操作，尤其适合分店同名、景区有多个门的情况。
-地铁：打开本段起终点间的公共交通方案。网页先把线路、方向、换乘、出口和步行安排放在一起，去高德时不用再输入一遍两地。
-步行：去下一处景点或入口时，打开对应目的地的步行导航；进出站、入园口、离园口都能按各自目标处理。
-
-图片里的按钮均截自实际网页。使用移动端浏览器标识核对过打车、公共交通、步行三个不同入口及相应参数；没有伪造高德App内部界面。本轮截图未在手机里实际发起打车、乘车或导航。接驾位置、最终方案与费用仍在高德内确认。
-官方参数参考：
+高德路线参数
 https://lbs.amap.com/api/uri-api/guide/travel/route
 https://lbs.amap.com/api/amap-mobile/guide/android/route
 https://lbs.amap.com/api/amap-mobile/guide/ios/route
 
-三、实际采用的开源 Skill 参考
+二、设计参考
 
-1. frontend-design
-来源：julianoczkowski/designer-skills
+暖白底、深色标题和杏色编号沿用旅行手记的视觉风格。把最晚出发时间放在路段旁，天气、预约和集合地点放在首页。按 layout-first-ui 的方法精简界面，景点故事和补充资料按需展开。
+
+frontend-design，julianoczkowski/designer-skills，Apache-2.0
+参考字体层级、留白、图文布局和响应式界面，项目使用了本地调整版。
 https://github.com/julianoczkowski/designer-skills/blob/main/frontend-design/SKILL.md
-许可证：Apache-2.0
 https://github.com/julianoczkowski/designer-skills/blob/main/LICENSE
-用途：前端视觉方向、字体层级、留白、图文布局、响应式界面。本机安装记录指向这个仓库，使用的是经本地调整的版本；不是仅凭同名归给其他作者。
 
-2. maplibre-cartography
-来源：MapLibre 官方 maplibre-agent-skills
+maplibre-cartography，MapLibre 官方 maplibre-agent-skills，MIT
+参考地图标注的可读性、图层顺序和制图检查方法。路书使用 Leaflet 绘制交互地图。
 https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-cartography/SKILL.md
-许可证：MIT
 https://github.com/maplibre/maplibre-agent-skills/blob/main/LICENSE.md
-用途：地图标注可读性、图层顺序、标记层次与视觉检查的方法参考。查阅了实际内容，未安装为额外运行依赖。当前网站地图引擎采用Leaflet，没有换成MapLibre GL JS。
 
-四、查阅对比与制作辅助
-
-map-init
+map-init，MIT
+参考地图初始化、坐标系和真实数据接入。
 https://github.com/henriod/geospatial-map-skill/blob/main/skill/map-init/SKILL.md
-许可证：MIT
 https://github.com/henriod/geospatial-map-skill/blob/main/LICENSE
-查阅对比了真实数据、坐标系和地图初始化方式；未把它的MapLibre项目脚手架作为本站底座。
 
-skill-creator（OpenAI）
+skill-creator，OpenAI，Apache-2.0
+参考 Skill 的文件组织、说明和复现步骤。
 https://github.com/openai/skills/tree/main/skills/.system/skill-creator
-许可证：Apache-2.0
 https://github.com/openai/skills/blob/main/skills/.system/skill-creator/LICENSE.txt
-用于组织Skill文件夹、说明与复现验收，属于制作辅助，不是旅行网站功能本身。
 
-以上是按实际查阅与使用记录整理。没有把查到但没用的其他Skill算进“参考”，也没有声称这是官方地图或旅游机构出品。网站生成、导航适配、共享清单及案例整理是本项目的实现。
-
-五、视觉来源与其他技术依赖
-
-视觉沿用旅行手记式的暖白底、深色粗字、留白、杏色编号、补充内容折叠。layout-first-ui为本机整理的界面精简流程，没有把它虚构成外部开源仓库。
-原站设计记录还参考过：
+行程网站的阅读顺序参考 Wanderlog 和 Lonely Planet。
 https://wanderlog.com/travel-maps
 https://www.lonelyplanet.com/journeys/itineraries
-这些是网站参考，不是开源Skill。
 
-运行库和服务也单独区分：
-- Leaflet 1.9.4：真实互动地图，BSD-2-Clause；https://github.com/Leaflet/Leaflet
-- gcoord 1.0.6：坐标转换，MIT；https://github.com/hujiulong/gcoord
-- OpenStreetMap：底图和道路数据；https://www.openstreetmap.org/copyright
-- Valhalla：案例中核对道路几何；https://github.com/valhalla/valhalla
-- 高德：跳转与导航入口；它是地图服务，不是开源Skill。
-- Open-Meteo：天气和日落；https://open-meteo.com/en/docs
-- Node.js/npm：本地运行与安装依赖；https://nodejs.org/en/download
-- SQLite用于本机演示；部署共享清单时使用自己的共享后端，例如Cloudflare D1。
+教程的图文编排参考 Stripe 的地球仪设计拆解，以及 Google Design 对地图配色的讲解。
+https://stripe.com/blog/globe
+https://design.google/library/exploring-color-google-maps
 
-六、使用与展示说明
+三、运行工具
 
-- 完整复现需要能读写文件、联网并运行Node.js的AI环境，Node最低22.13。只有聊天能力时不能直接安装和发布网站。
-- 本机模式仅保存在本机；跨设备同步需配置共享后端。截图中的勾选同步用两个独立浏览器和独立演示数据库核对，不影响用户原来的清单。
-- 截图以南京2026-11-21—22虚构演示行程为案例。预报和开放信息为整理当时的快照，换日期需重新查证。没有把未完成的预约、购票或酒店写成已订。
-- 图像展示的是网页效果，不是高德客户端录屏。部分截图省去了与展示无关的额外说明和署名浮层，全部出处集中在本TXT；地图内原生署名保留。
-- 景区路线按来源核对；南博提供馆区与入口定位，未制作室内展厅楼层图。站内衔接和定位接入与实际道路有区别标记。
-- 不能把HTTP成功、构建成功或脚本测试通过直接当成现场路线精度、实时路况或真机导航已经全面验证。
-- 已核对本机Chrome内核的桌面/手机尺寸、路线筛选、图像显示和共享清单；Windows/Linux有安装指导，没有声称都做过真机实测。
-- 分享Skill时发送完整文件夹或ZIP，保留模板、脚本、锁文件和参考说明；使用者采用自己的账号、密钥和部署资源。
+- Leaflet 1.9.4 — 真实互动地图，BSD-2-Clause，https://github.com/Leaflet/Leaflet
+- gcoord 1.0.6 — 坐标转换，MIT，https://github.com/hujiulong/gcoord
+- OpenStreetMap — 底图和道路数据，https://www.openstreetmap.org/copyright
+- Valhalla — 案例中核对道路几何，https://github.com/valhalla/valhalla
+- Open-Meteo — 天气和日落，https://open-meteo.com/en/docs
+- Node.js/npm — 本地运行与安装依赖，https://nodejs.org/en/download
+- SQLite 支持本地共享清单预览。线上共享可以使用自己的 Cloudflare D1 数据库。
 
-七、宣传图片的照片和资料出处
+四、图片索引
+
+截图 01 到 08 展示南京示例，09 到 11 展示苏州手机测试中的酒店菜单和高德跳转结果。南京行程按 2026 年 11 月 20 日的资料编排。换日期时请更新景点预约、交通和天气。完整网页长图见 docs/nanjing-full-page.png，互动步骤见 README.md。
+
+原始照片的处理方式记录在下方。教程图版按版心做了缩放、局部取景、叠放标注和设备示意。nanjing.jpg 使用秦淮夜景作底图，屏幕内是玄武湖。gates.jpg 收入石象和明楼。lakeside.jpg 使用玄武湖。museum.jpg 展示 Prof. Gary Lee Todd 拍摄的砖画局部。图版中的摄影作品及其取景沿用各自许可。作者、原图和许可链接如下。
 
 玄武湖和紫金山
-作者/处理：Windmemories；等比缩放，未裁切
+作者/处理：Windmemories，等比缩放
 许可：CC BY-SA 4.0
 来源：https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg
 许可链接：https://creativecommons.org/licenses/by-sa/4.0
 
 南京博物院南侧入口建筑
-作者/处理：Yisu FANG，2020年拍摄；原图未修改
+作者/处理：Yisu FANG，2020年拍摄，原图收录
 许可：CC BY-SA 4.0
 来源：https://commons.wikimedia.org/wiki/File:Nanjing_Museum_front_door.jpg
 许可链接：https://creativecommons.org/licenses/by-sa/4.0/
 
 竹林七贤与荣启期砖画
-作者/处理：Prof. Gary Lee Todd；等比缩放，未裁切
+作者/处理：Prof. Gary Lee Todd，等比缩放
 许可：CC BY-SA 4.0
 来源：https://commons.wikimedia.org/wiki/File:Seven_Sages_of_the_Bamboo_Grove_1.Nanjing_Museum.jpg
 许可链接：https://creativecommons.org/licenses/by-sa/4.0
 
 老门东街巷
-作者/处理：Zhou Guanhuai，2024年拍摄；原图未修改
+作者/处理：Zhou Guanhuai，2024年拍摄，原图收录
 许可：CC0
 来源：https://commons.wikimedia.org/wiki/File:Laomendong_(Nanjing).jpg
 许可链接：https://creativecommons.org/publicdomain/zero/1.0/
 
 老门东牌坊
-作者/处理：A Chinese user；等比缩放，未裁切
+作者/处理：A Chinese user，等比缩放
 许可：CC BY-SA 4.0
 来源：https://commons.wikimedia.org/wiki/File:Laomendong_Gate,_202207.jpg
 许可链接：https://creativecommons.org/licenses/by-sa/4.0
 
 夫子庙秦淮河夜景
-作者/处理：Dick Rochester；等比缩放，未裁切
+作者/处理：Dick Rochester，等比缩放
 许可：CC BY-SA 2.0
 来源：https://commons.wikimedia.org/wiki/File:Confucius_Temple_and_Qinhuai_River,_Nanjing_Night.jpg
 许可链接：https://creativecommons.org/licenses/by-sa/2.0
 
 明孝陵石象路石象
-作者/处理：Farm，2006年拍摄；原图未修改
+作者/处理：Farm，2006年拍摄，原图收录
 许可：CC BY-SA 3.0
 来源：https://commons.wikimedia.org/wiki/File:MingXiaoling_Animal_Elephant_01.jpg
 许可链接：https://creativecommons.org/licenses/by-sa/3.0/
 
 明孝陵明楼
-作者/处理：User:Vmenkov；等比缩放，未裁切
+作者/处理：User:Vmenkov，等比缩放
 许可：CC BY-SA 3.0
 来源：https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_-_Ming_Lou_-_P1060537.JPG
 许可链接：https://creativecommons.org/licenses/by-sa/3.0
 
-地图署名：© OpenStreetMap contributors。
-景点故事：对应南京博物院、中山陵园管理局、南京地方志及玄武湖等原始出处，在完整案例中逐点保留。
-图片上的参考列表与额外说明已省去，出处在此文件集中提供。
-
-八、网页全景长图与分享文件检查
-
-南京两日-网页全景长图.png为整个网页的静态截图。第一天含首页、天气、清单和当日行程；第二天接续完整行程，交通、游览步骤和景点背景已展开。地图已加载完整后截入长图，不需要再联网请求地图服务。
-这是展示用图片：图内按钮、清单和导航入口不具备点击功能。实际生成可操作网站时使用随包Skill。
-展示文件不再附南京HTML，内容为8张效果图、网页全景长图、Skill分享ZIP和本TXT。Skill内部保留生成网页所需的模板代码。查看PNG长图不需要安装运行环境。未打包研究过程、原站、浏览器状态、数据库、检查脚本或本机执行记录。
-酒店为空；没有真实订单、车次、联系人、证件号码或作者住址。保留的是南京公共景点、通用集合点、通用物品和演示日期。
-已检查已知用户名/账号、个人住址和酒店、个人物品前缀、邮箱/电话号码、证件号、密钥、数据库及发布标识、本机路径和图片元数据。第三方开源作者与公开摄影作者的署名继续保留在本TXT及原始资料中。
-
-九、GitHub 公开版补充
-南京案例为虚构演示，不是作者的实际行程。另附三张经作者确认可以公开的苏州功能测试截图，包含酒店菜单和手机从浏览器跳转高德的打车、公共交通页面；用于展示跳转结果，未据此宣称实际下单或完成导航。
+地图数据 © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+景点背景取自南京博物院、中山陵园管理局、南京地方志和玄武湖等资料。具体条目见 assets/examples/nanjing/trip.json 中各景点的来源记录。

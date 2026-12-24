@@ -1,18 +1,48 @@
-![Travel Site Kit](cover.png)
+![A night on the Qinhuai River and the mobile itinerary for Nanjing](plates/nanjing.jpg)
 
-[简体中文](../README.md) · [Screenshot gallery](gallery.md) · [Agent instructions (ZH)](../SKILL.md)
+[简体中文](../README.md) · [Full itinerary](nanjing-full-page.png) · [Screen gallery](gallery.md) · [SKILL.md](../SKILL.md)
 
-# A travel itinerary you can use on the go
+# A pocket guide for two days in Nanjing
 
-Travel Site Kit is an Agent Skill that turns trip notes and booking times into a mobile website for short trips in China. Open the next stop to see which gate to use, when to leave and how to get there. Each leg includes a link to Amap for directions.
+You enter the Ming Xiaoling Mausoleum through Gate 3 and leave through Gate 7. Where should the route to lunch begin?
 
-<a href="screenshots/01-首页.png"><img src="screenshots/01-首页.png" width="32%" alt="Nanjing itinerary"></a> <a href="screenshots/02-当天路线.png"><img src="screenshots/02-当天路线.png" width="32%" alt="Route for the day"></a> <a href="screenshots/03-交通导航.png"><img src="screenshots/03-交通导航.png" width="32%" alt="Travel options"></a>
+I built **Travel Site Kit** around details like this. Give a coding agent your dates, bookings and travel plans. It builds a mobile site you can share with your group, with separate arrival and departure points for each stop.
 
-Tap a screenshot to zoom in, or [view the full itinerary](nanjing-full-page.png).
+## Day one · Find the right exit
 
-## Run the Nanjing example
+![From Xinjiekou to Nanjing Museum via Minggugong](plates/transfer.jpg)
 
-Use Git, Node.js 22.13+ and npm. The example includes the route and weather snapshots. It runs locally without a map API key or a cloud account.
+Meet outside Exit 20 of Xinjiekou Station before the 08:10 departure. Tap **1 → 2** on the day map. Take Line 2 toward Jingtianlu for three stops. At Minggugong, leave through Exit 1. Open the walking link in the transit details to pick up the route from that exit to the south gate of Nanjing Museum.
+
+![Two walking links, one from Minggugong Station to the museum and one from Jiefang Gate to Jimingsi Station](plates/details.jpg)
+
+Each walking step gets its own link. On the way back the next day, a tap starts the walk at Jiefang Gate and takes you to Jimingsi Station.
+
+## At the museum, follow a fold in a robe
+
+![Detail of the Seven Sages of the Bamboo Grove and Rong Qiqi brick relief](plates/museum.jpg)
+
+How many bricks does one fold cross? Look closely for the joints, then step back to see the figure. I tucked observations like this under 景点背景 (background) so the map stays easy to find on the way there.
+
+## Day two · Keep walking after the seventh stop
+
+![Walk from Gate 3 past the stone elephants and Ming Tower to Gate 7](plates/gates.jpg)
+
+The circled numbers mark stops along the walk. Stop 7 is Ming Tower. Stop 8 is Gate 7, where the next leg begins. Tap **2 → 3** to see the route to Muxuyuan Station. In [trip.json](../assets/examples/nanjing/trip.json), the stop named `xiaoling` carries a separate `exit` for the walk to lunch.
+
+## How long can we stay by the lake?
+
+![A lakeside view and the second day's departures](plates/lakeside.jpg)
+
+The 1.3 km walk ends at Jiefang Gate at 16:50. The group plans to be back at Xinjiekou by 18:05. That gives us 75 minutes.
+
+![The 50-minute return window covers a 32-minute journey, a 15-minute buffer and 3 minutes to spare](plates/timing.jpg)
+
+Leave by **17:15** and you have about 25 minutes to sit by the water. The trip takes an estimated 32 minutes including walking and transfers. Add a 15-minute buffer, then round the 47 minutes up to 50. Try [moving the departure back five minutes](../references/full-example.md#把出发时间推迟五分钟) to see how the itinerary check catches the two-minute shortfall.
+
+## Run the example
+
+Use Git, Node.js 22.13+ and npm. The sample includes route and weather data collected on 20 November 2026. Map tiles load online.
 
 ```sh
 git clone https://github.com/yewanstar/travel-site-kit.git
@@ -27,21 +57,21 @@ npm test
 npm run dev
 ```
 
-Open the printed local URL. Try filtering the route to a single leg. The two-day [sample](../references/full-example.md) has 12 stops and 10 legs. For the final trip back to Xinjiekou, a 32-minute transit estimate plus 15 minutes of buffer requires more than the original 45 minutes. The itinerary allows 50 and shows a 17:15 departure for an 18:05 arrival.
+Open the local URL printed in your terminal. Choose 第二天 (day two), select **5 → 6** in the list below the map and open 交通详情 (transit details). Follow the steps to Jimingsi Station, then change lines at Gulou.
 
-## Plan another trip
+## Plan a different trip
 
-For Codex, run this in your project with [Skills CLI](https://github.com/vercel-labs/skills) (Node.js 22.20+). Other agents can read [SKILL.md](../SKILL.md) from a full checkout.
+Install with [Skills CLI](https://github.com/vercel-labs/skills) in a Codex project (Node.js 22.20+), or point a coding agent at [SKILL.md](../SKILL.md) in a local checkout.
 
 ```sh
 npx skills add yewanstar/travel-site-kit -a codex
 ```
 
-> Use $travel-site-kit to turn my itinerary into a mobile site. Keep my booking times, include entrance and exit gates, add a rain alternative and verify each transfer. Preview locally without publishing.
+> Use $travel-site-kit to turn my two-day Hangzhou itinerary into a mobile guide. We have a museum booking at 10 on day one. Show when to leave, which subway exits to take and where to walk from there. Include an option for rain and a shared packing list. Preview it locally.
 
-The sample UI and detailed guides are in Chinese. Recheck conditions and reservations before traveling. Live tiles require a network connection. Open navigation links in a mobile browser. Launching Amap depends on the installed app and device permissions. For automatic routing, see [service requirements](../references/dependencies.md). For a shared packing list across devices, see [deployment](../references/deployment.md).
+The sample and technical guides are in Chinese. [Refresh bookings and weather](../references/content.md) for your travel dates. Navigation links use Amap on phones with the app installed and permission to open it. [Automatic routing](../references/dependencies.md) uses your Amap Web Service key. [Sharing a packing list](../references/deployment.md) across devices uses your own backend.
 
-[MIT license for code](../LICENSE) · [Photo credits](../assets/examples/nanjing/IMAGES.md) · [Sources and licenses](参考来源与补充说明.txt)
+[Rebuild the return trip slide](https://github.com/yewanstar/ppt-image-hybrid-rebuild/blob/main/docs/english.md) · [MIT license for code](../LICENSE) · [Image credits](../assets/examples/nanjing/IMAGES.md) · [Sources](参考来源与补充说明.txt)
 
 ---
 
